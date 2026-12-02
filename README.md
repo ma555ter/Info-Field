@@ -1,5 +1,7 @@
 # Info-Field
 
+![Info-Field Fano-Hamming & Landauer-Carlstrom Diagram](viz/info_field_fano_hamming.svg)
+
 **Topological Information Field Theory (`Memory !i Rapidity`), Fano-Hamming `[7,4,3]` Self-Correction & Reversible Landauer-Carlstrom Transport on $M_{504}$.**
 
 Part of the **Euler Kernel Group / Information !i Gravitation** ecosystem:
