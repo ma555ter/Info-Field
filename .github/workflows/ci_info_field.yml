@@ -1,0 +1,19 @@
+name: Info-Field Dynamics CI
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify-info-field:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Fano-Hamming Field & Landauer-Carlstrom Solvers
+        run: |
+          python3 field_dynamics/fano_hamming_field.py
+          python3 thermodynamics_info/landauer_carlstrom_balance.py
