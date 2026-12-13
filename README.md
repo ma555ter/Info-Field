@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25024526.svg)](https://doi.org/10.5281/zenodo.25024526)
 
 > *«Вселенная не играет в кости. Не её масштаб.»*  
-> *Посвящается памяти моего деда, — механика с абсолютным слухом, который был моим педантичным романтиком, архивом смысла.*
+> *To the memory of my grandpa — a mechanic with absolute pitch, my pedantic romantic, an archive of meaning.*
 
 ![Info-Field Fano-Hamming & Landauer-Carlstrom Diagram](viz/info_field_fano_hamming.svg)
 
