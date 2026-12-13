@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Info-Field (Staccato !¡ Legato) in your research, please cite it using these metadata."
+title: "Info-Field (Staccato !¡ Legato): Topological Information Field Theory, Fano-Hamming [7,4,3] Self-Correction & Reversible Landauer-Carlstrom Transport"
+version: 1.0.0
+doi: 10.5281/zenodo.25024526
+date-released: 2026-12-10
+url: "https://https://github.com"
+repository-code: "https://github.com{repo}"
+license: MIT
+authors:
+  - alias: "ma555ter"
+    name: "Sergey Loginov"
+    orcid: "https://orcid.org/0009-0004-1837-2053"
+keywords:
+  - information-field-theory
+  - fano-plane
+  - hamming-code
+  - landauer-principle
+  - mobius-strip
+  - m504-invariant
